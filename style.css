@@ -24,7 +24,8 @@ body{
     border-radius: 10px;
     margin-bottom: 20px;
     min-height: 50px;
-    text-align: right; 
+    text-align: right;
+    overflow: auto;
 }
 
 .buttons{
